@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HerediGen Perú - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">HerediGen Perú</a>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="servicios.html">CONSEJERÍA GENÉTICA</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li><a href="contactanos.html">CONTACTANOS</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Bienvenido a HerediGen Perú</h1>
+            <p>Información y apoyo sobre cáncer hereditario.</p>
+            <button onclick="scrollToContent()">Explorar Más</button>
+        </div>
+        <div class="slider">
+            <img src="images/CANCER.webp" alt="Imagen 1">
+        </div>
+    </section>
+
+    <section class="content">
+       <!-- Sección Interactiva: ¿Qué son los genes? -->
+<section id="genes" class="wrapper reveal">
+    <div class="inner">
+        <header class="align-center">
+            <h2>¿Qué son los genes?</h2>
+        </header>
+
+        <!-- CONTENEDOR A DOS COLUMNAS -->
+        <div class="genes-row">
+            <!-- COLUMNA DE TEXTO -->
+            <div class="genes-text">
+                <p class="genes-intro">
+                    Los genes, que son partes del ADN, contienen la información que heredamos de nuestros padres. 
+                    Están organizados en 
+                    <a class="glossary-link" 
+                       href="https://www.genome.gov/es/genetics-glossary/Cromosoma" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       title="Ver definición de cromosoma en el glosario del NHGRI">
+                        cromosomas
+                    </a>, y durante la formación de óvulos y espermatozoides se separan, de modo que cada hijo 
+                    recibe una copia de cada progenitor. Este proceso fue descrito por Mendel en sus leyes de la herencia.
+                </p>
+
+                <button class="expand-btn" id="expandGenes">Leer Más</button>
+
+                <div class="genes-expanded" id="genesExpanded" hidden>
+                    <p>
+                        Cuando uno de esos genes tiene una alteración heredada, puede alterar el control del crecimiento
+                        celular y aumentar el riesgo de ciertos cánceres. Esto resalta la importancia de la genética
+                        en la prevención y detección temprana.
+                    </p>
+                </div>
+            </div>
+
+            <!-- COLUMNA DE IMAGEN -->
+            <figure class="genes-figure">
+                <img src="images/CAUSAS.png" alt="Ilustración de genes y ADN">
+            
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- Sección interactiva: ¿Por qué los síndromes de cáncer hereditario tienen causas genéticas? -->
+<section id="hereditary-syndromes" class="wrapper reveal">
+    <div class="inner">
+        <header class="align-center">
+            <h2>¿Por qué los síndromes de cáncer hereditario tienen causas genéticas?</h2>
+        </header>
+
+<p class="genes-intro">
+    Los síndromes de cáncer hereditario tienen causas genéticas debido a alteraciones en un grupo de 
+    <span class="term-popover" tabindex="0">
+        genes
+        <span class="term-popover-box">
+            <span class="term-popover-title">Genes</span>
+            <span class="term-popover-text">
+                Los genes son las unidades mínimas de información para la transmisión de características de padres a hijos;
+                contienen una cierta cantidad de ADN.
+            </span>
+            <a class="term-popover-btn" 
+               href="https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene" 
+               target="_blank" 
+               rel="noopener noreferrer">
+                Ver más
+            </a>
+        </span>
+    </span> responsables de la regulación del crecimiento, reparación y la muerte celular en el cuerpo. 
+    Estos genes se dividen en:
+</p>
+
+
+        <div class="genetic-grid">
+            <!-- Card 1 -->
+            <article class="gene-card">
+                <h3>Genes supresores de tumores</h3>
+               <p>
+    Su función normal es detener el crecimiento de la célula cuando el 
+    <span class="term-popover" tabindex="0">
+        ADN
+        <span class="term-popover-box">
+            <span class="term-popover-title">ADN</span>
+            <span class="term-popover-text">
+                Es una molécula dentro de las células que contiene la información genética necesaria para su desarrollo y crecimiento.
+            </span>
+            <a class="term-popover-btn"
+               href="https://www.cancer.gov/espanol/publicaciones/diccionarios/diccionario-cancer/def/adn"
+               target="_blank"
+               rel="noopener noreferrer">
+                Ver más
+            </a>
+        </span>
+    </span> está dañado. Cuando están alterados, pierden su rol protector y permiten que las células dañadas sigan creciendo.
+</p>
+
+                <div class="gene-examples">
+                    <span class="gene-tag">BRCA1</span>
+                    <span class="gene-tag">BRCA2</span>
+                    <span class="gene-tag">TP53</span>
+                    <span class="gene-tag">APC</span>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="gene-card">
+                <h3>Protooncogenes</h3>
+                <p>
+                    Estos genes regulan el crecimiento de las células. Cuando se alteran, pueden hiperactivarse 
+                    y transformarse en oncogenes, lo que conduce a un crecimiento descontrolado de las células.
+                </p>
+                <div class="gene-examples">
+                    <span class="gene-tag">RET</span>
+                    <span class="gene-tag">MET</span>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="gene-card">
+                <h3>Genes reparadores de ADN</h3>
+                <p>
+                    Participan en la corrección de errores después de daños en el ADN. Cuando fallan, 
+                    se acumulan mutaciones que pueden favorecer la aparición de cáncer.
+                </p>
+                <div class="gene-examples">
+                    <span class="gene-tag">MLH1</span>
+                    <span class="gene-tag">MSH2</span>
+                    <span class="gene-tag">MSH6</span>
+                    <span class="gene-tag">PMS2</span>
+                </div>
+            </article>
+        </div>
+
+        <div class="genes-heredity-note">
+            <strong>Herencia:</strong> Cuando estos genes se alteran, existe la posibilidad de heredarlos de padres a hijos o no. 
+            Esta transmisión puede seguir patrones de <strong>herencia mendeliana</strong> y también <strong>no mendeliana</strong>, 
+            dependiendo del tipo de alteración y del gen implicado.
+        </div>
+    </div>
+</section>
+<!-- Sección: Herencia mendeliana -->
+<section id="herencia-mendeliana" class="wrapper reveal">
+    <div class="inner">
+        <header class="align-center">
+            <h2>Herencia mendeliana</h2>
+        </header>
+
+        <div class="herencia-layout">
+            <!-- Columna imagen + leyenda -->
+            <figure class="pedigree-figure">
+                <!-- Cambia la ruta por tu imagen real del familiograma -->
+                <img src="images/Imagen1.png" 
+                     alt="Familiograma con patrón de herencia autosómica dominante">
+                <figcaption>
+                    Este familiograma ilustra un patrón de herencia autosómica dominante, como el observado en algunos casos
+                    de cáncer de mama hereditario. Los círculos representan individuos de sexo femenino y los cuadrados a los masculinos.
+                    Las líneas horizontales unen parejas y las verticales descienden a sus hijos, identificándose cada nivel como 
+                    1ra generación (abuelos), 2da generación (padres) y así sucesivamente.
+                </figcaption>
+            </figure>
+
+            <!-- Columna texto explicativo -->
+            <div class="herencia-text">
+                <p>
+                    El cáncer de mama hereditario es un ejemplo claro para explicar la herencia mendeliana, ya que sigue un patrón
+                    de tipo <strong>autosómico dominante</strong>. Esto significa que basta con heredar una sola copia alterada del gen
+                    (de uno de los padres) para tener una mayor predisposición a desarrollar la enfermedad.
+                </p>
+
+                <p>
+                    Esta predisposición suele deberse a alteraciones patogénicas o probablemente patogénicas en genes como 
+                    <strong>BRCA1, BRCA2, TP53, PTEN, CDH1</strong> o <strong>STK11</strong>, que normalmente ayudan a reparar el ADN o 
+                    controlar el crecimiento celular. Cuando uno de estos genes se altera (muta), las células pueden crecer sin control 
+                    y aumenta el riesgo de cáncer.
+                </p>
+
+                <p>
+                    Para que se desarrolle un tumor, suele ser necesario un <strong>"segundo golpe"</strong>. Podemos visualizar a los genes 
+                    como interruptores de seguridad: si uno es defectuoso (gen alterado heredado), la célula aún conserva un interruptor 
+                    de respaldo (la copia sana heredada del otro progenitor). Cuando el cáncer aparece, a lo largo de la vida ese 
+                    interruptor de respaldo también se daña en una célula. Este segundo golpe puede deberse al envejecimiento, a factores 
+                    ambientales o simplemente al azar.
+                </p>
+
+                <p>
+                    Es importante destacar que no todos los casos con antecedentes familiares se deben a alteraciones patogénicas o 
+                    probablemente patogénicas en genes ampliamente descritos. En muchos, el riesgo puede deberse a la combinación de 
+                    factores genéticos, ambientales o de estilo de vida, como la alimentación, el peso, el consumo de alcohol o la 
+                    exposición hormonal, que también influyen en la aparición del cáncer.
+                </p>
+            </div>
+        </div>
+
+        <!-- Bloque "Ver más" con los dos enlaces -->
+        <div class="herencia-more">
+            <p>
+                Si deseas profundizar más en los fundamentos de la herencia mendeliana y su relación con el cáncer hereditario, 
+                puedes revisar las siguientes fuentes:
+            </p>
+            <div class="herencia-links">
+                <a class="herencia-btn" 
+                   href="https://onlinelibrary.wiley.com/doi/full/10.1038/npg.els.0003934" 
+                   target="_blank" 
+                   rel="noopener noreferrer">
+                    Ver más (artículo Wiley)
+                </a>
+                <a class="herencia-btn secondary" 
+                   href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11228857/#iyae078-s3" 
+                   target="_blank" 
+                   rel="noopener noreferrer">
+                    Ver más (artículo PMC)
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Sección: ¿Qué es el familiograma? -->
+<section id="familiograma" class="wrapper reveal">
+    <div class="inner">
+        <header class="align-center">
+            <h2>¿Qué es el familiograma?</h2>
+        </header>
+
+        <div class="familiograma-layout">
+            <!-- Columna texto -->
+            <div class="familiograma-text">
+                <p>
+                    El familiograma representa gráficamente el historial de enfermedades relevantes que se presentan en una familia,
+                    especialmente en aquellas con posible componente genético, como el cáncer hereditario.
+                </p>
+
+                <div class="familiograma-cards">
+                    <article class="fam-card">
+                        <h3>Mínimo tres generaciones</h3>
+                        <p>
+                            Se grafica, como mínimo, a los abuelos (1ra generación), padres (2da generación) e hijos 
+                            (3ra generación), permitiendo visualizar patrones hereditarios.
+                        </p>
+                    </article>
+
+                    <article class="fam-card">
+                        <h3>Símbolos estandarizados</h3>
+                        <div class="simbolos-grid">
+                            <div class="simbolo-card">
+                                <div class="simbolo-icon circle"></div>
+                                <span>Círculo = mujer</span>
+                            </div>
+                            <div class="simbolo-card">
+                                <div class="simbolo-icon square"></div>
+                                <span>Cuadrado = varón</span>
+                            </div>
+                            <div class="simbolo-card">
+                                <div class="simbolo-icon diagonal"></div>
+                                <span>Línea diagonal = persona fallecida</span>
+                            </div>
+                            <div class="simbolo-card">
+                                <div class="simbolo-icon shaded"></div>
+                                <span>Sombreado = persona afectada por cáncer</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="fam-card">
+                        <h3>Información que se anota</h3>
+                        <ul>
+                            <li>Tipo de cáncer presentado por cada persona.</li>
+                            <li>Edad actual o edad de fallecimiento.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Columna imagen -->
+            <figure class="familiograma-figure">
+                <!-- Cambia esta ruta por tu imagen real del familiograma -->
+                <img src="images/Imagen2.png" 
+     alt="Ejemplo de familiograma con varias generaciones"
+     class="lightbox-img">
+                <figcaption>
+                    Ejemplo de familiograma que integra tres generaciones y permite identificar patrones de posible cáncer hereditario.
+                </figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+<!-- Sección: Genes asociados a cáncer o síndromes hereditarios -->
+<section id="genes-organos" class="wrapper reveal">
+    <div class="inner">
+        <header class="align-center">
+            <h2>Genes asociados a cáncer o síndromes hereditarios</h2>
+        </header>
+
+        <div class="genes-organos-layout">
+            <!-- Imagen principal -->
+            <figure class="genes-organos-figure">
+                <!-- Cambia esta ruta por tu imagen real -->
+               <img src="images/Imagen3.png" 
+     alt="Órganos y genes asociados con riesgo de cáncer hereditario"
+     class="lightbox-img">
+                <figcaption>
+                    Esta imagen muestra cada órgano y los genes asociados, junto con el porcentaje de riesgo de padecer cáncer estimado a lo largo de la vida.
+                </figcaption>
+            </figure>
+
+            <!-- Bloques interactivos por órgano / genes -->
+            <div class="genes-organos-info">
+                <p class="genes-intro">
+                    Distintos genes se asocian a un mayor riesgo de cáncer en órganos específicos. A continuación se resumen 
+                    algunos ejemplos relevantes:
+                </p>
+
+                <details class="genes-panel">
+                    <summary>Mama y ovario – BRCA1 y BRCA2</summary>
+                    <p>
+                        <strong>BRCA1</strong> y <strong>BRCA2</strong> elevan fuertemente el riesgo de cáncer de mama y de ovario 
+                        a lo largo de la vida. Estos genes participan en la reparación del ADN; cuando se alteran, las células 
+                        pueden acumular daños y transformarse en células tumorales.
+                    </p>
+                </details>
+
+                <details class="genes-panel">
+                    <summary>Colon y endometrio – MLH1, MSH2, MSH6, PMS2 (síndrome de Lynch)</summary>
+                    <p>
+                        Los genes <strong>MLH1, MSH2, MSH6</strong> y <strong>PMS2</strong> se relacionan con el síndrome de Lynch, 
+                        que incrementa el riesgo de cáncer colorrectal y de endometrio, entre otros. Son genes reparadores de ADN y, 
+                        al alterarse, favorecen la acumulación de errores genéticos.
+                    </p>
+                </details>
+
+                <details class="genes-panel">
+                    <summary>Colon – APC (poliposis adenomatosa familiar)</summary>
+                    <p>
+                        Alteraciones en el gen <strong>APC</strong> causan un riesgo casi del 100% de cáncer de colon en la poliposis 
+                        adenomatosa familiar (FAP), debido al desarrollo de numerosos pólipos desde edades tempranas.
+                    </p>
+                </details>
+
+                <details class="genes-panel">
+                    <summary>Estómago y mama – CDH1</summary>
+                    <p>
+                        El gen <strong>CDH1</strong> se asocia a cáncer gástrico difuso hereditario y también a cáncer de mama. 
+                        Está involucrado en la adhesión celular; su alteración facilita la invasión y diseminación de células tumorales.
+                    </p>
+                </details>
+
+                <details class="genes-panel">
+                    <summary>Riñón, páncreas, tiroides y otros – VHL, PTEN, STK11 y más</summary>
+                    <p>
+                        Genes como <strong>VHL, PTEN</strong> y <strong>STK11</strong>, entre otros, incrementan el riesgo de cáncer 
+                        en órganos como riñón, páncreas o tiroides. Cada uno forma parte de síndromes hereditarios específicos que 
+                        requieren una evaluación y seguimiento personalizados.
+                    </p>
+                </details>
+
+                <div class="genes-legend-box">
+                    <p>
+                        Estas asociaciones entre genes y órganos ayudan a orientar la vigilancia, la prevención y la consejería genética 
+                        en personas y familias con sospecha de cáncer hereditario.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Sección: Recomendaciones para los síndromes más comunes de cáncer hereditario -->
+<section id="recomendaciones-hereditario" class="wrapper reveal">
+    <div class="inner">
+        <header class="align-center">
+            <h2>Recomendaciones para los síndromes más comunes de cáncer hereditario</h2>
+        </header>
+
+        <div class="reco-grid">
+            <!-- 1. Cáncer de mama -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Cáncer de mama hereditario" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer de mama hereditario</h3>
+                        <a class="reco-link" href="https://www.nccn.org/patients/guidelines/content/PDF/genetics-patient.pdf" target="_blank" rel="noopener noreferrer">
+                            Ver guía NCCN
+                        </a>
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Vigilancia</summary>
+                    <ul>
+                        <li>Autoexploración mensual de las mamas, conociendo el aspecto y textura normales.</li>
+                        <li>Reportar cualquier cambio (bulto, secreción, retracción de piel o pezón, cambios en la textura) al médico.</li>
+                        <li>Si continúa en edad fértil, idealmente realizar la autoexploración cuando el periodo casi finaliza.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Exámenes auxiliares</summary>
+                    <ul>
+                        <li><strong>Mamografía de tamizaje:</strong> usa bajas dosis de rayos X para evaluar la mama. Un radiólogo revisa las imágenes; si hay hallazgos sospechosos, se realiza una mamografía diagnóstica con imágenes más detalladas.</li>
+                        <li><strong>Resonancia magnética de mama:</strong> recomendada en personas con genes alterados de alto riesgo (BRCA1/2, TP53, etc.).</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Cirugía reductora de riesgo</summary>
+                    <p>
+                        <strong>Mastectomía bilateral profiláctica:</strong> consiste en extraer ambas mamas para disminuir el riesgo de cáncer en el futuro. Debe evaluarse cuidadosamente según el contexto clínico, psicológico y familiar.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Quimioprevención</summary>
+                    <p>
+                        La indicación de medicamentos se evalúa sólo por el médico tratante, según el nivel de riesgo:
+                    </p>
+                    <ul>
+                        <li><strong>Premenopausia:</strong> tamoxifeno, que ayuda a reducir la acción del estrógeno en el cuerpo.</li>
+                        <li><strong>Postmenopausia:</strong> raloxifeno, con función similar al tamoxifeno.</li>
+                    </ul>
+                </details>
+            </article>
+
+            <!-- 2. Cáncer de ovario / trompas -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Cáncer de ovario y trompas" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer de ovario / trompas</h3>
+                        <a class="reco-link" href="https://www.nccn.org/patients/guidelines/content/PDF/genetics-patient.pdf" target="_blank" rel="noopener noreferrer">
+                            Ver guía NCCN
+                        </a>
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Aspectos clave</summary>
+                    <ul>
+                        <li>La mayoría de los cánceres de ovario comienzan en las trompas de Falopio, no directamente en el ovario.</li>
+                        <li>No existe tamizaje efectivo que haya demostrado disminuir la mortalidad (CA-125 y ecografía transvaginal se usan solo en investigación o vigilancia estrecha).</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Cirugía reductora de riesgo</summary>
+                    <ul>
+                        <li><strong>Salpingooforectomía reductora de riesgo:</strong> extracción de ovarios y trompas de Falopio en personas con alteraciones en BRCA1, BRCA2, BRIP1, RAD51C, RAD51D; puede ser opción en otros genes según criterio médico.</li>
+                        <li>Si la paciente es premenopáusica, debe discutirse la <strong>menopausia quirúrgica</strong> y sus implicancias con un especialista.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Menopausia quirúrgica</summary>
+                    <p>
+                        Extirpar los ovarios antes de la menopausia produce una caída brusca de estrógeno, que puede causar:
+                    </p>
+                    <ul>
+                        <li>Sofocos, sudoración nocturna, insomnio, cambios de humor.</li>
+                        <li>Sequedad vaginal, cambios cognitivos, aumento de peso.</li>
+                        <li>Mayor riesgo a largo plazo de enfermedades cardiovasculares y osteoporosis.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Otras opciones quirúrgicas</summary>
+                    <ul>
+                        <li><strong>Histerectomía:</strong> puede añadirse a la salpingooforectomía, especialmente en portadoras de BRCA1/2 por posible mayor riesgo de cáncer uterino seroso.</li>
+                        <li><strong>Salpingectomía reductora de riesgo:</strong> extirpar sólo las trompas, preservando los ovarios, puede considerarse en mujeres premenopáusicas que desean evitar la menopausia temprana; aún no es estándar porque falta evidencia concluyente.</li>
+                    </ul>
+                    <p>
+                        En pacientes con alto riesgo, la <strong>salpingooforectomía reductora de riesgo</strong> sigue siendo la recomendada.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Fertilidad</summary>
+                    <p>
+                        A pesar de extirpar ovarios y trompas, es posible preservar la oportunidad de embarazo al <strong>congelar óvulos o embriones</strong> antes del procedimiento, siempre bajo evaluación médica individualizada.
+                    </p>
+                </details>
+            </article>
+
+            <!-- 3. Síndrome de Lynch y poliposis (colon / endometrio) -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Síndrome de Lynch y síndrome de poliposis" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Síndrome de Lynch / FAP</h3>
+                        <a class="reco-link" href="https://www.nccn.org/patients/guidelines/content/PDF/colon-patient.pdf" target="_blank" rel="noopener noreferrer">
+                            Ver guía colon NCCN
+                        </a>
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Vigilancia intensiva</summary>
+                    <ul>
+                        <li>Colonoscopías regulares con intervalos más cortos (cada 1–2 años).</li>
+                        <li>Inicio del tamizaje entre los 20–25 años, o 2–5 años antes del caso más joven de cáncer colorrectal en la familia.</li>
+                        <li>En síndrome de Lynch, se enfatiza la detección temprana con colonoscopías de alta calidad y extirpación completa de pólipos.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Cirugía profiláctica / terapéutica</summary>
+                    <ul>
+                        <li>En <strong>poliposis adenomatosa familiar (FAP)</strong>, puede recomendarse colectomía profiláctica si hay múltiples pólipos o alto riesgo de malignidad.</li>
+                        <li>En <strong>síndrome de Lynch</strong>, puede considerarse <strong>colectomía subtotal</strong> en algunos casos de cáncer colorrectal, por el alto riesgo de recurrencia.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Quimioprevención</summary>
+                    <p>
+                        Dependiendo de la indicación del médico a cargo, la <strong>aspirina diaria</strong> puede ser sugerida para reducir el riesgo de cáncer colorrectal en estos síndromes, aunque la dosis y duración deben individualizarse.
+                    </p>
+                </details>
+            </article>
+
+            <!-- 4. Cáncer de tiroides (síndromes MEN / RET) -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp"alt="Cáncer de tiroides hereditario" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer de tiroides hereditario</h3>
+                        <a class="reco-link" href="https://www.nccn.org/patients/guidelines/content/PDF/thyroid-patient.pdf" target="_blank" rel="noopener noreferrer">
+                            Ver guía tiroides NCCN
+                        </a>
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Prevención quirúrgica</summary>
+                    <p><strong>Tiroidectomía profiláctica:</strong> recomendada según el codón mutado en el gen <strong>RET</strong>:</p>
+                    <ul>
+                        <li><strong>Alto riesgo (MEN2B, codón 918):</strong> antes del 1 año de edad.</li>
+                        <li><strong>Riesgo moderado (MEN2A, codones 634, 609, 611, etc.):</strong> antes de los 5 años.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Seguimiento</summary>
+                    <ul>
+                        <li>Después de la tiroidectomía, el médico puede solicitar calcio sérico y calcitonina periódica.</li>
+                        <li>Ecografía tiroidea periódica (cada 1–2 años) desde la infancia o adolescencia, según el riesgo.</li>
+                    </ul>
+                </details>
+            </article>
+
+            <!-- 5. Cáncer de páncreas -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Cáncer de páncreas hereditario" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer de páncreas hereditario</h3>
+                        <a class="reco-link" href="https://www.nccn.org/patients/guidelines/content/PDF/genetics-patient.pdf" target="_blank" rel="noopener noreferrer">
+                            Ver guía genética NCCN
+                        </a>
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Vigilancia</summary>
+                    <p>
+                        Se recomienda vigilancia anual con <strong>MRCP (colangiopancreatografía por resonancia magnética) con contraste</strong> 
+                        o <strong>ecografía endoscópica</strong> en personas de alto riesgo.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Edad de inicio según gen</summary>
+                    <ul>
+                        <li><strong>STK11:</strong> desde los 30–35 años.</li>
+                        <li><strong>CDKN2A:</strong> desde los 40 años.</li>
+                        <li><strong>ATM o BRCA2:</strong> desde los 50 años.</li>
+                        <li><strong>BRCA1, MLH1, MSH2, MSH6, EPCAM, PALB2 o TP53:</strong> desde los 50 años si existe uno o más parientes de primer o segundo grado con cáncer de páncreas, o 10 años antes de la edad de diagnóstico en la familia.</li>
+                    </ul>
+                </details>
+            </article>
+
+            <!-- 6. Cáncer de próstata -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Cáncer de próstata hereditario" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer de próstata hereditario</h3>
+                        <a class="reco-link" href="https://www.nccn.org/patients/guidelines/content/PDF/genetics-patient.pdf" target="_blank" rel="noopener noreferrer">
+                            Ver guía genética NCCN
+                        </a>
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Tamizaje temprano</summary>
+                    <ul>
+                        <li>El examen rectal digital (DRE) se usa solo si es necesario.</li>
+                        <li>La prueba principal es el <strong>antígeno prostático específico (APS o PSA)</strong>.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>PSA: qué es y qué significa</summary>
+                    <ul>
+                        <li>El PSA es una proteína producida por la próstata que ayuda al movimiento de los espermatozoides en el semen.</li>
+                        <li>Cuando hay un problema en la próstata (cáncer, hiperplasia, infección), puede aumentar el PSA en sangre.</li>
+                        <li>Por ello, un PSA elevado no siempre significa cáncer, pero sí requiere evaluación médica.</li>
+                    </ul>
+                </details>
+            </article>
+
+            <!-- 7. Cáncer de endometrio -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Cáncer de endometrio" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer de endometrio</h3>
+                        <!-- Guía específica puede añadirse si se desea -->
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Prevención: manejo de estrógeno</summary>
+                    <p>
+                        Identificar y manejar factores que aumentan la exposición al estrógeno sin oposición de progesterona:
+                    </p>
+                    <ul>
+                        <li><strong>Síndrome de ovario poliquístico (SOP).</strong></li>
+                        <li><strong>Obesidad</strong> (el tejido graso convierte otras hormonas en estrógeno).</li>
+                        <li><strong>Terapia de reemplazo hormonal con estrógenos solos</strong> (sin progesterona).</li>
+                        <li><strong>Menarquia temprana o menopausia tardía</strong> (mayor número de ciclos menstruales).</li>
+                    </ul>
+                    <p>
+                        Todos los casos son diferentes; solo un médico puede determinar el origen del desequilibrio hormonal y el tratamiento adecuado.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Detección precoz</summary>
+                    <p>
+                        Cualquier <strong>sangrado o manchado vaginal anormal fuera del periodo menstrual</strong> debe ser evaluado 
+                        inmediatamente por un médico, tanto en mujeres premenopáusicas como postmenopáusicas.
+                    </p>
+                </details>
+            </article>
+
+            <!-- 8. Síndrome de Li-Fraumeni (LFS) -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Síndrome de Li-Fraumeni" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Síndrome de Li-Fraumeni (LFS)</h3>
+                        <!-- Se pueden añadir enlaces a guías específicas -->
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Vigilancia intensiva</summary>
+                    <p>
+                        Debido a la alteración del gen <strong>TP53</strong>, el objetivo es detectar cualquier cáncer en la etapa más temprana posible:
+                    </p>
+                    <ul>
+                        <li>Resonancia magnética de cuerpo entero y cerebral <strong>anual</strong> para todas las edades (desde la infancia).</li>
+                        <li>Exámenes físicos completos cada 6–12 meses.</li>
+                        <li>Screenings específicos para mama, piel, colon, próstata, etc., comenzando a edades tempranas, según la historia familiar.</li>
+                    </ul>
+                    <p>Cada caso es diferente; solo el médico puede definir qué pruebas son más apropiadas.</p>
+                </details>
+
+                <details>
+                    <summary>Cirugía reductora de riesgo</summary>
+                    <p>
+                        <strong>Mastectomía preventiva:</strong> puede considerarse para reducir drásticamente el riesgo de cáncer de mama en portadoras de TP53. 
+                        La decisión es altamente individualizada.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Evitar factores de riesgo</summary>
+                    <p>
+                        Evitar la <strong>radiación ionizante</strong> siempre que sea posible, ya que puede inducir nuevos cánceres en personas con LFS.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Asesoramiento genético y opciones reproductivas</summary>
+                    <ul>
+                        <li>Informar a la familia cuando existe un diagnóstico confirmado, para evaluar la realización de pruebas genéticas.</li>
+                        <li>Considerar opciones reproductivas como el <strong>Diagnóstico Genético Preimplantacional (DGP)</strong> para evitar transmitir la variante a la descendencia.</li>
+                    </ul>
+                </details>
+            </article>
+
+            <!-- 9. Cáncer gástrico hereditario / alto riesgo -->
+            <article class="reco-card">
+                <div class="reco-header">
+                    <img src="images/PORTADA.webp" alt="Cáncer gástrico hereditario o familiar" class="reco-img lightbox-img">
+                    <div>
+                        <h3>Cáncer gástrico</h3>
+                        <!-- Enlace a guías puede añadirse aquí -->
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Evaluación genética</summary>
+                    <p>
+                        La evaluación genética busca identificar riesgo familiar. Es clave la referencia a consejería genética cuando hay:
+                    </p>
+                    <ul>
+                        <li>Múltiples familiares con cáncer gástrico.</li>
+                        <li>Tumores <strong>MSI-H/dMMR</strong> (sospecha de síndrome de Lynch).</li>
+                        <li>Histología difusa (sospecha de variantes en <strong>CDH1</strong>).</li>
+                    </ul>
+                    <p>
+                        El médico decide qué factores evaluar y cuándo derivar a genética, según la historia clínica y los antecedentes familiares.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Detección temprana</summary>
+                    <p>
+                        En personas de alto riesgo se recomienda <strong>vigilancia endoscópica</strong>, especialmente cuando existen:
+                    </p>
+                    <ul>
+                        <li>Lesiones premalignas: metaplasia intestinal, displasia gástrica.</li>
+                        <li>Síndromes hereditarios como:
+                            <ul>
+                                <li><strong>Cáncer gástrico difuso hereditario (CDH1):</strong> puede indicarse gastrectomía total profiláctica.</li>
+                                <li><strong>Síndrome de Lynch (MMR-d):</strong> vigilancia endoscópica periódica.</li>
+                                <li><strong>Poliposis adenomatosa familiar (FAP):</strong> vigilancia endoscópica sistemática.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Seguimiento post-tratamiento de lesiones tempranas</summary>
+                    <p>
+                        Después de resección endoscópica (ER) de lesiones tempranas:
+                    </p>
+                    <ul>
+                        <li>Gastroscopia cada 6 meses durante 1 año.</li>
+                        <li>Luego, gastroscopia anual hasta completar 5 años, o según recomendación del especialista.</li>
+                    </ul>
+                </details>
+            </article>
+        </div>
+    </div>
+</section>
+
+        <!-- Aquí puedes agregar más secciones si me das más información -->
+    </section>
+
+    <script src="script.js"></script>
+    <footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-column">
+            <h3>HerediGen Perú</h3>
+            <p>
+                Información y orientación básica sobre cáncer hereditario, 
+                con enfoque en prevención, vigilancia y consejería genética.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Consejería genética</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactanos.html">Contáctanos</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Importante</h4>
+            <p class="footer-warning">
+                La información de este sitio es de carácter educativo y no reemplaza 
+                la evaluación ni las indicaciones de un profesional de la salud.
+            </p>
+            <p class="footer-contact">
+                Ante dudas personales, consulta siempre con tu médico o un servicio 
+                de consejería genética.
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© HerediGen Perú <span id="footerYear"></span>. Todos los derechos reservados.</span>
+    </div>
+</footer>
+
+</body>
+</html>
